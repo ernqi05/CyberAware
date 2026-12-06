@@ -1,0 +1,4 @@
+streamlit==1.52.2
+catboost==1.2.8
+pandas>=2.2,<3
+scipy>=1.13,<2

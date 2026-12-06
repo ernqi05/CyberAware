@@ -1,0 +1,259 @@
+{
+  "predictors_in_order": [
+    "q1",
+    "q2",
+    "q3",
+    "q14",
+    "q17",
+    "q23",
+    "q24",
+    "q87",
+    "q26",
+    "q27",
+    "q84",
+    "q80",
+    "q76",
+    "q85",
+    "q36",
+    "q42",
+    "q48",
+    "q99",
+    "q89"
+  ],
+  "questions": {
+    "q1": {
+      "name": "Age",
+      "question": "How old are you?",
+      "codes": {
+        "1": "12 years old or younger",
+        "2": "13 years old",
+        "3": "14 years old",
+        "4": "15 years old",
+        "5": "16 years old",
+        "6": "17 years old",
+        "7": "18 years old or older"
+      }
+    },
+    "q2": {
+      "name": "Sex",
+      "question": "What is your sex?",
+      "codes": {
+        "1": "Female",
+        "2": "Male"
+      }
+    },
+    "q3": {
+      "name": "Grade",
+      "question": "In what grade are you?",
+      "codes": {
+        "1": "9th grade",
+        "2": "10th grade",
+        "3": "11th grade",
+        "4": "12th grade",
+        "5": "Ungraded or other grade"
+      }
+    },
+    "q14": {
+      "name": "School safety absence",
+      "question": "During the past 30 days, on how many days did you not go to school because you felt you would be unsafe at school or on your way to or from school?",
+      "codes": {
+        "1": "0 days",
+        "2": "1 day",
+        "3": "2 or 3 days",
+        "4": "4 or 5 days",
+        "5": "6 or more days"
+      }
+    },
+    "q17": {
+      "name": "Physical fight at school",
+      "question": "During the past 12 months, how many times were you in a physical fight on school property?",
+      "codes": {
+        "1": "0 times",
+        "2": "1 time",
+        "3": "2 or 3 times",
+        "4": "4 or 5 times",
+        "5": "6 or 7 times",
+        "6": "8 or 9 times",
+        "7": "10 or 11 times",
+        "8": "12 or more times"
+      }
+    },
+    "q23": {
+      "name": "Racial/ethnic discrimination",
+      "question": "During your life, how often have you felt that you were treated badly or unfairly in school because of your race or ethnicity?",
+      "codes": {
+        "1": "Never",
+        "2": "Rarely",
+        "3": "Sometimes",
+        "4": "Most of the time",
+        "5": "Always"
+      }
+    },
+    "q24": {
+      "name": "School bullying",
+      "question": "During the past 12 months, have you ever been bullied on school property?",
+      "codes": {
+        "1": "Yes",
+        "2": "No"
+      }
+    },
+    "q87": {
+      "name": "Academic performance",
+      "question": "During the past 12 months, how would you describe your grades in school?",
+      "codes": {
+        "1": "Mostly A's",
+        "2": "Mostly B's",
+        "3": "Mostly C's",
+        "4": "Mostly D's",
+        "5": "Mostly F's",
+        "6": "None of these grades",
+        "7": "Not sure"
+      }
+    },
+    "q26": {
+      "name": "Sadness / hopelessness",
+      "question": "During the past 12 months, did you ever feel so sad or hopeless almost every day for two weeks or more in a row that you stopped doing some usual activities?",
+      "codes": {
+        "1": "Yes",
+        "2": "No"
+      }
+    },
+    "q27": {
+      "name": "Suicidal ideation",
+      "question": "During the past 12 months, did you ever seriously consider attempting suicide?",
+      "codes": {
+        "1": "Yes",
+        "2": "No"
+      }
+    },
+    "q84": {
+      "name": "Poor mental health",
+      "question": "During the past 30 days, how often was your mental health not good? (Poor mental health includes stress, anxiety, and depression.)",
+      "codes": {
+        "1": "Never",
+        "2": "Rarely",
+        "3": "Sometimes",
+        "4": "Most of the time",
+        "5": "Always"
+      }
+    },
+    "q80": {
+      "name": "Social media frequency",
+      "question": "How often do you use social media?",
+      "codes": {
+        "1": "I do not use social media",
+        "2": "A few times a month",
+        "3": "About once a week",
+        "4": "A few times a week",
+        "5": "About once a day",
+        "6": "Several times a day",
+        "7": "About once an hour",
+        "8": "More than once an hour"
+      }
+    },
+    "q76": {
+      "name": "Physical activity",
+      "question": "During the past 7 days, on how many days were you physically active for a total of at least 60 minutes per day? (Add up all the time you spent in any kind of physical activity that increased your heart rate and made you breathe hard some of the time.)",
+      "codes": {
+        "1": "0 days",
+        "2": "1 day",
+        "3": "2 days",
+        "4": "3 days",
+        "5": "4 days",
+        "6": "5 days",
+        "7": "6 days",
+        "8": "7 days"
+      }
+    },
+    "q85": {
+      "name": "Sleep duration",
+      "question": "On an average school night, how many hours of sleep do you get?",
+      "codes": {
+        "1": "4 or less hours",
+        "2": "5 hours",
+        "3": "6 hours",
+        "4": "7 hours",
+        "5": "8 hours",
+        "6": "9 hours",
+        "7": "10 or more hours"
+      }
+    },
+    "q36": {
+      "name": "Electronic vaping",
+      "question": "During the past 30 days, on how many days did you use an electronic vapor product?",
+      "codes": {
+        "1": "0 days",
+        "2": "1 or 2 days",
+        "3": "3 to 5 days",
+        "4": "6 to 9 days",
+        "5": "10 to 19 days",
+        "6": "20 to 29 days",
+        "7": "All 30 days"
+      }
+    },
+    "q42": {
+      "name": "Alcohol use",
+      "question": "During the past 30 days, on how many days did you have at least one drink of alcohol?",
+      "codes": {
+        "1": "0 days",
+        "2": "1 or 2 days",
+        "3": "3 to 5 days",
+        "4": "6 to 9 days",
+        "5": "10 to 19 days",
+        "6": "20 to 29 days",
+        "7": "All 30 days"
+      }
+    },
+    "q48": {
+      "name": "Marijuana use",
+      "question": "During the past 30 days, how many times did you use marijuana?",
+      "codes": {
+        "1": "0 times",
+        "2": "1 or 2 times",
+        "3": "3 to 9 times",
+        "4": "10 to 19 times",
+        "5": "20 to 39 times",
+        "6": "40 or more times"
+      }
+    },
+    "q99": {
+      "name": "Basic needs support",
+      "question": "During your life, how often has there been an adult in your household who tried hard to make sure your basic needs were met, such as looking after your safety and making sure you had clean clothes and enough to eat?",
+      "codes": {
+        "1": "Never",
+        "2": "Rarely",
+        "3": "Sometimes",
+        "4": "Most of the time",
+        "5": "Always"
+      }
+    },
+    "q89": {
+      "name": "Verbal abuse at home",
+      "question": "During your life, how often has a parent or other adult in your home insulted you or put you down?",
+      "codes": {
+        "1": "Never",
+        "2": "Rarely",
+        "3": "Sometimes",
+        "4": "Most of the time",
+        "5": "Always"
+      }
+    }
+  },
+  "missing_token": "MISSING",
+  "positive_class": 1,
+  "prototype_threshold": 0.29,
+  "threshold_source": "7C training-only selection, not reselected",
+  "model_sha256": "1ea6e20cfb6c3d43819926a2b73397f7c5d6f00de73ef785f9f1292c90752357",
+  "training_rows": 15918,
+  "reference_metrics_source": "8J repeated internal CV; not independent performance of exported artifact",
+  "reference_metrics": {
+    "F1": 0.6099183952311568,
+    "AP": 0.6152540180803343,
+    "ROC_AUC": 0.8615346677315276,
+    "Precision": 0.5795723772583683,
+    "Recall": 0.6438971596113321,
+    "Accuracy": 0.8583364744314612
+  },
+  "shap_units": "raw log-odds",
+  "intended_use": "Research prototype only; not diagnosis, prospective risk estimate or individual safeguarding decision."
+}
